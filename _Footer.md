@@ -1,1 +1,1 @@
-&copy; repository contributors - Respect GNU GPL 3.0
+&copy; Ziocash/UPO-Algorithms-1 repository contributors - Respect GNU GPL 3.0
