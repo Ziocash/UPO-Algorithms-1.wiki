@@ -4,16 +4,16 @@ This repository is meant to be an helpful and an inspirational guide for develop
 
 Structures implementations are available in [`src`](https://github.com/Ziocash/UPO-Algorithms-1/tree/main/src) folder.
 
-Structures:
+## Structures
 
-* Stack
+* [[Stack|Stack]]
 * Queue
 * Binary Search Tree
 * Hash Tables:
   * Linear Probing
   * Separate Chaining
 
-Extra excercises:
+## Extra excercises
 
 * Advanced pointers and concepts
 * Intro exercises:
