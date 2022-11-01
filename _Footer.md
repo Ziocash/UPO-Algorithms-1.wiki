@@ -1,1 +1,1 @@
-&copy; to repository contributors
+&copy; repository contributors - Respect GNU GPL 3.0
