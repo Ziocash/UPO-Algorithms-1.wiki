@@ -118,7 +118,7 @@ Removes an element to the given stack (respecting stack structure), removing on 
 void upo_stack_pop(upo_stack_t stack, int destroy_data);
 ```
 
-Can be implemented with a simple , then settings pointers.
+Can be implemented with a simple node removal, deleting user-given data if `destroy_data` is flagged.
 
 **IMPORTANT**: requires empty function, because the stack cannot be empty.
 
