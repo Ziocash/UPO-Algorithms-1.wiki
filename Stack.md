@@ -203,7 +203,7 @@ while(!upo_stack_is_empty(stack))
 }
 ```
 
-### Available functions complexities
+## Available functions complexities
 
 Function | Worst case complexity
 ---------|---------
