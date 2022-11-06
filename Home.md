@@ -8,7 +8,7 @@ Structures implementations are available in [`src`](https://github.com/Ziocash/U
 
 * [[Stack|Stack]]
 * [[Queue|Queue]]
-* Binary Search Tree
+* [[Binary Search Tree|Binary search tree]]
 * Hash Tables:
   * Linear Probing
   * Separate Chaining
