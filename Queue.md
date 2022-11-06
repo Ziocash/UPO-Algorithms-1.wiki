@@ -216,7 +216,7 @@ if(queue != NULL)
     return queue->size > 0 ? 0 : 1;
 ```
 
-### Available functions complexities
+## Available functions complexities
 
 Function | Worst case complexity
 ---------|---------
