@@ -10,8 +10,10 @@ Structures implementations are available in [`src`](https://github.com/Ziocash/U
 * [[Queue|Queue]]
 * [[Binary Search Tree|Binary search tree]]
 * Hash Tables:
-  * [[Linear Probing|Hash Table with Linear Probing]]
+  * [[Linear Probing|Hash table with Linear Probing]]
   * Separate Chaining
+    * [[Linked list (standard)|Hash table with Separate Chaining]]
+    * Ordered linked list
 
 ## Extra excercises
 
