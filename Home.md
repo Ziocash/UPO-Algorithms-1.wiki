@@ -13,7 +13,7 @@ Structures implementations are available in [`src`](https://github.com/Ziocash/U
   * [[Linear Probing|Hash table with Linear Probing]]
   * Separate Chaining
     * [[Linked list (standard)|Hash table with Separate Chaining]]
-    * [[Ordered linked list|Hash table with Separate Chaining (Ordered)]
+    * [[Ordered linked list|Hash table with Separate Chaining (Ordered)]]
 
 ## Extra excercises
 
