@@ -290,6 +290,87 @@ int upo_bst_contains(const upo_bst_t tree, const void *key)
 }
 ```
 
+### Delete
+
+Deletes the given key in the given node.
+
+```c
+void upo_bst_delete(upo_bst_t tree, const void *key, int destroy_data);
+```
+
+Deleting a node in a BST is a very complex operation and this function requires 3 subfunctions:
+
+- `upo_bst_delete_impl`: compares nodes, searching for the given key in the tree recursively.
+- `upo_bst_delete_1c_impl`: deletes a node with one child only (1c stands for one child).
+- `upo_bst_delete_2c_impl`: deletes a node with two children only (2c stands for two children), can be implemented deleting min or max.
+- `upo_bst_destroy_node`: destroys the given node and user-given data if `destroy_data` is flagged.
+
+```c
+void upo_bst_destroy_node(upo_bst_node_t *node, int destroy_data)
+{
+    if (node == NULL)
+        return;
+
+    if (destroy_data)
+    {
+        free(node->key);
+        free(node->value);
+    }
+    free(node);
+}
+
+/** Deletes a node with two children, can be implemented in 2 ways:
+ *  - selecting max and appending left child
+ *  - selecting min and appending right child
+ */
+void *upo_bst_delete_2c_impl(upo_bst_node_t *node, int destroy_data, upo_bst_comparator_t cmp)
+{
+    upo_bst_node_t *temp = upo_bst_max_impl(node->left);
+    node->key = temp->key;
+    node->value = temp->value;
+    node->left = upo_bst_delete_impl(node->left, temp->key, destroy_data, cmp);
+    return node;
+}
+
+// Deletes a node checking where is the node child (left or right)
+void *upo_bst_delete_1c_impl(upo_bst_node_t *node, int destroy_data)
+{
+    upo_bst_node_t *temp = node;
+    if (node->left != NULL)
+        node = node->left;
+    else
+        node = node->right;
+    upo_bst_destroy_node(temp, destroy_data);
+    return node;
+}
+
+//Compares keys and chooses what approach should be used
+void *upo_bst_delete_impl(upo_bst_node_t *node, const void *key, int destroy_data, upo_bst_comparator_t cmp)
+{
+    if (node == NULL)
+        return NULL;
+
+    if (cmp(key, node->key) < 0) //key is less than node->key
+        node->left = upo_bst_delete_impl(node->left, key, destroy_data, cmp);
+    else if (cmp(key, node->key) > 0) //key is greater than node->key
+        node->right = upo_bst_delete_impl(node->right, key, destroy_data, cmp);
+    else if (node->left != NULL && node->right != NULL) //node has two children
+        node = upo_bst_delete_2c_impl(node, destroy_data, cmp);
+    else //node has one child
+        node = upo_bst_delete_1c_impl(node, destroy_data);
+    return node;
+}
+
+//Public delete function
+void upo_bst_delete(upo_bst_t tree, const void *key, int destroy_data)
+{
+    if(tree == NULL || tree->root == NULL)
+        return;
+
+    tree->root = upo_bst_delete_impl(tree->root, key, destroy_data, tree->key_cmp);
+}
+```
+
 ### Tree size
 
 Returns the number of nodes stored in the given tree.
