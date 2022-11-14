@@ -18,7 +18,7 @@ Structures implementations are available in [`src`](https://github.com/Ziocash/U
 ## Extra excercises
 
 * Advanced pointers and concepts
-* Intro exercises:
+* [Intro exercises](https://github.com/Ziocash/UPO-Algorithms-1/blob/27793656b9ac98caed35fc213952bfedfef266fd/intro-exercises/README.md):
   * Generic copy function
   * Generic binary search
   * Generic dump array
