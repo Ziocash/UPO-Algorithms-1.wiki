@@ -19,9 +19,9 @@ Structures implementations are available in [`src`](https://github.com/Ziocash/U
 
 * Advanced pointers and concepts
 * [Intro exercises](https://github.com/Ziocash/UPO-Algorithms-1/blob/27793656b9ac98caed35fc213952bfedfef266fd/intro-exercises/README.md):
-  * Generic copy function
-  * Generic binary search
-  * Generic dump array
+  * [Generic copy function](https://github.com/Ziocash/UPO-Algorithms-1/blob/27793656b9ac98caed35fc213952bfedfef266fd/intro-exercises/cptrs-ex01-any_copy/README.md)
+  * [Generic binary search](https://github.com/Ziocash/UPO-Algorithms-1/blob/27793656b9ac98caed35fc213952bfedfef266fd/intro-exercises/cptrs-ex02-binary_search/README.md)
+  * [Generic dump array](https://github.com/Ziocash/UPO-Algorithms-1/blob/27793656b9ac98caed35fc213952bfedfef266fd/intro-exercises/cptrs-ex03-dump_array/README.md)
 * Find duplicates
 * Post-fixed evaluation (reversed polish notation)
 * Sort playlists
