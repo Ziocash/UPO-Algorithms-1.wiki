@@ -9,7 +9,7 @@ The linear probing is a technique to handle collisions:
    1. if the address is free (either can be empty or containing deleted content) it stores the value
    2. if the address is in use, the address hops to the next one
 
-![linear probing - provided by Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Hash_table_5_0_1_1_1_1_0_SP.svg/1024px-Hash_table_5_0_1_1_1_1_0_SP.svg.png)
+![linear probing - provided by Wikipedia](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Hash_table_5_0_1_1_1_1_0_SP.svg/1920px-Hash_table_5_0_1_1_1_1_0_SP.svg.png)
 
 **Hash table with linear probing is in the same file with the one using separate chaining.**
 
